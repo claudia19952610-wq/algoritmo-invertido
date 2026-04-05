@@ -1,0 +1,17 @@
+Algoritmo primo
+	Escribir "pide un numero primo"
+	Leer numeroingresado;
+	iteracion = 1;
+	divisionReciduoCero = 0;
+	Mientras iteracion <= numeroingresado Hacer
+		si (numeroingresado % iteracion == 0) Entonces
+			divisionReciduoCero = divisionReciduoCero + 1;
+		FinSi
+		iteracion = iteracion + 1;
+	FinMientras
+	si (divisionReciduoCero == 2) Entonces
+		Escribir "El numero es primo ";
+	SiNo
+		Escribir "El numero no es primo ";
+	FinSi
+FinAlgoritmo
